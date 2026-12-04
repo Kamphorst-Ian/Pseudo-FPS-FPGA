@@ -5,7 +5,7 @@
 O jogo foi implementado na placa **Terasic DE0 (FPGA Cyclone III EP3C16F484C6)**, como trabalho de graduação na **UFSC**, a partir do projeto [**CSGO-fpga-Edition**](https://github.com/bruce311/CSGO-fpga-Edition), feito originalmente para a DE1-SoC. O trabalho é dividido entre hardware e software:
 - **Hardware:** escrito em **Verilog HDL** no **Quartus II 13.1**. Faz a máquina de estados que desenha e apaga os inimigos, a saída **VGA** com as imagens guardadas em ROM (160×120, 64 cores), o cronômetro e o placar.
 - **Software:** um processador **Nios II/e**, criado no **Qsys** dentro da própria FPGA e programado em **C** no **Eclipse (Nios II EDS)**, controla as regras e a inteligência dos inimigos.
-- **Mouse:** pode-se jogar pelas chaves da placa ou pelo **mouse do PC**, que conversa com o Nios II pelo cabo USB-Blaster (JTAG UART) e aparece no monitor como uma mira. Essa parte usa um programa em **Python** que tambem pior a qualidade das imagens e transforma em .mif.
+- **Mouse:** pode-se jogar pelas chaves da placa ou pelo **mouse do PC**, que conversa com o Nios II pelo cabo USB-Blaster (JTAG UART) e aparece no monitor como uma mira. Essa parte usa um programa em **Python** que tambem piora a qualidade das imagens e transforma em .mif.
 
 **Autores:** Rodrigo C. (https://github.com/RodrigoCarbonelJunior) e Ian K.
 
