@@ -9,7 +9,8 @@ O jogo foi implementado na placa **Terasic DE0 (FPGA Cyclone III EP3C16F484C6)**
 
 **Autores:** Rodrigo C. (https://github.com/RodrigoCarbonelJunior) e Ian K.
 
-![Pseudo FPS](doc/img/pseudo_fps.png)
+<img width="1122" height="572" alt="image" src="https://github.com/user-attachments/assets/0a052deb-9cdc-4ff8-bc7f-b49028821d9a" />
+
 
 ---
 
