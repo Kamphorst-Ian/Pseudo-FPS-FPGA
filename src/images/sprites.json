@@ -1,0 +1,43 @@
+{
+  "_comentario": "Coordenadas e tamanhos na tela de 160x120. Troque os PNGs e ajuste x, y, w, h. Depois rode: python3 ../tools/build_images.py   (dither: suaviza o fundo)",
+  "background": "background.png",
+  "enemies": [
+    {
+      "file": "enemy1.png",
+      "x": 6,
+      "y": 62,
+      "w": 20,
+      "h": 44
+    },
+    {
+      "file": "enemy2.png",
+      "x": 40,
+      "y": 58,
+      "w": 24,
+      "h": 42
+    },
+    {
+      "file": "enemy3.png",
+      "x": 96,
+      "y": 50,
+      "w": 15,
+      "h": 30
+    },
+    {
+      "file": "enemy4.png",
+      "x": 66,
+      "y": 56,
+      "w": 26,
+      "h": 44
+    }
+  ],
+  "win": {
+    "file": "win.png",
+    "x": 52,
+    "y": 46,
+    "w": 56,
+    "h": 28
+  },
+  "dither": false,
+  "background_dim": 0.8
+}

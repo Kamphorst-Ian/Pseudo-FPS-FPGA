@@ -1,0 +1,11 @@
+{
+  "_comentario": "Imagens ORIGINAIS do CS:GO. Para usar: copie para src/images/. Coordenadas e tamanhos na tela de 160x120. Troque os arquivos PNG e ajuste x, y, w, h. Depois rode: python3 ../tools/build_images.py",
+  "background": "background.png",
+  "enemies": [
+    {"file": "enemy1.png", "x": 32,  "y": 62, "w": 8, "h": 16},
+    {"file": "enemy2.png", "x": 65,  "y": 65, "w": 8, "h": 17},
+    {"file": "enemy3.png", "x": 87,  "y": 66, "w": 8, "h": 15},
+    {"file": "enemy4.png", "x": 104, "y": 54, "w": 8, "h": 13}
+  ],
+  "win": {"file": "win.png", "x": 48, "y": 44, "w": 64, "h": 32}
+}

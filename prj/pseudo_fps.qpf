@@ -1,0 +1,7 @@
+# Projeto Quartus II 13.1 - Pseudo FPS (porte do CSGO-fpga-Edition) na DE0 (Cyclone III EP3C16F484C6)
+QUARTUS_VERSION = "13.1"
+DATE = "16:30:00  December 01, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "pseudo_fps"
